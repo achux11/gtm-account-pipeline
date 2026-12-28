@@ -18,7 +18,8 @@ HUBSPOT_BATCH = 100
 
 WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 # Wikimedia asks every client to identify itself.
-USER_AGENT = os.getenv("GTM_USER_AGENT", "gtm-account-pipeline/1.0 (portfolio project)")
+USER_AGENT = os.getenv(
+    "GTM_USER_AGENT", "gtm-account-pipeline/1.0 (https://github.com/achux11/gtm-account-pipeline) python-httpx")
 ENRICH_CONCURRENCY = int(os.getenv("ENRICH_CONCURRENCY", "3"))
 
 FREEMAIL = {"gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "icloud.com", "aol.com"}
