@@ -20,7 +20,7 @@ inbound_forms.csv   ─┘    (SQLite)  accounts  Wikidata  rules +   queue +  H
 |---|---|---|
 | **ingest** | Loads the three sources into `raw_records` unchanged | Raw data kept for lineage |
 | **dedupe** | Merges rows into one account per company and one contact per email | Matches on company domain, a normalized name key (`Exxon Mobil Corp` = `ExxonMobil`), then fuzzy names (score ≥ 92, blocked by first letter). Personal emails (gmail) still match through the company name. `account_records` keeps which rule merged each row |
-| **enrich** | Adds industry, employees, revenue, country and website from Wikidata (free, no key) | Prefers the candidate whose official website matches the account domain. Async with a concurrency cap, retries 429/5xx with backoff and `Retry-After`, caches every response in SQLite so reruns make zero calls |
+| **enrich** | Adds industry, employees, revenue, country and website from Wikidata (free, no key) | Prefers the candidate whose official website matches the account domain. Async with a concurrency cap, retries 429/5xx with backoff and `Retry-After`, calls are spaced out and a 429 pauses every caller, and every response is cached in SQLite so reruns make zero calls |
 | **score** | Rules score (size, revenue, industry, inbound intent) plus a Claude assessment: tier, score, use cases, rationale, confidence | Forced tool call with a JSON schema, validated with Pydantic (tier must agree with score, use cases from a fixed list, rationale ≤ 60 words). Invalid output is sent back with the error for one repair; if it still fails, the account keeps the rules tier and is flagged for review, so nothing invalid reaches the CRM. Accounts with no firmographics also go to review |
 | **route** | Founders (Tier A), AE North America or International (Tier B), marketing nurture (Tier C), RevOps review (flagged) | Each queue has one clear next step |
 | **sync** | Upserts companies and contacts into HubSpot and links each contact to its company | Creates custom properties (rerun-safe), upserts on a unique key so reruns update instead of duplicating, batches of 100, retries 429/5xx. Without a token it writes the payloads to `output/` as a dry run |
@@ -41,7 +41,7 @@ inbound_forms.csv   ─┘    (SQLite)  accounts  Wikidata  rules +   queue +  H
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest -q                      # 18 tests, no network needed
+python -m pytest -q                      # 20 tests, no network needed
 
 read -s ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
 read -s HUBSPOT_TOKEN && export HUBSPOT_TOKEN   # HubSpot service key (optional)
