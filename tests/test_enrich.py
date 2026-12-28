@@ -45,6 +45,7 @@ def _mock_wikidata(router, flaky=False):
 
     def handler(request):
         p = dict(request.url.params)
+        assert "maxlag" not in p          # read-only client: no maxlag
         calls["n"] += 1
         if flaky and calls["n"] == 1:
             return httpx.Response(429, headers={"Retry-After": "1"})
@@ -62,12 +63,13 @@ def _mock_wikidata(router, flaky=False):
     return calls
 
 
-def test_enrich_run_with_retry_and_cache(con):
+def test_enrich_run_with_retry_and_cache(con, monkeypatch):
+    monkeypatch.setattr(config, "ENRICH_MIN_INTERVAL", 0.0)
     con.execute("INSERT INTO accounts VALUES (1, 'name:chevron', 'Chevron', NULL, 1, 1)")
     with respx.mock() as router:
         calls = _mock_wikidata(router, flaky=True)
         stats = enrich.run(con)
-        assert stats["matched"] == 1 and stats["retries"] == 1
+        assert stats["matched"] == 1 and stats["retries"] == 1 and stats["rate_limited"] == 1
         row = con.execute("SELECT * FROM enrichment").fetchone()
         assert row["industry"] == "petroleum industry" and row["employees"] == 45298
         assert row["revenue_usd"] == 200_949_000_000 and row["country"] == "United States"
@@ -77,3 +79,20 @@ def test_enrich_run_with_retry_and_cache(con):
         before = calls["n"]
         stats2 = enrich.run(con)
         assert calls["n"] == before and stats2["api_calls"] == 0 and stats2["cache_hits"] >= 3
+
+
+def test_calls_are_spaced_out(con, monkeypatch):
+    import asyncio
+    import time
+    monkeypatch.setattr(config, "ENRICH_MIN_INTERVAL", 0.2)
+
+    async def go():
+        async with httpx.AsyncClient() as http:
+            client = enrich.WikidataClient(con, http, concurrency=3)
+            start = time.monotonic()
+            await asyncio.gather(*(client.search(n) for n in ("a", "b", "c", "d")))
+            return time.monotonic() - start
+
+    with respx.mock() as router:
+        router.get(config.WIKIDATA_API).mock(return_value=httpx.Response(200, json={"search": []}))
+        assert asyncio.run(go()) >= 0.6          # 4 calls, at least 0.2 s apart

@@ -20,7 +20,9 @@ WIKIDATA_API = "https://www.wikidata.org/w/api.php"
 # Wikimedia asks every client to identify itself.
 USER_AGENT = os.getenv(
     "GTM_USER_AGENT", "gtm-account-pipeline/1.0 (https://github.com/achux11/gtm-account-pipeline) python-httpx")
-ENRICH_CONCURRENCY = int(os.getenv("ENRICH_CONCURRENCY", "3"))
+ENRICH_CONCURRENCY = int(os.getenv("ENRICH_CONCURRENCY", "1"))
+# Minimum gap between Wikidata calls, in seconds (Wikimedia asks clients to go slowly).
+ENRICH_MIN_INTERVAL = float(os.getenv("ENRICH_MIN_INTERVAL", "0.5"))
 
 FREEMAIL = {"gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "icloud.com", "aol.com"}
 

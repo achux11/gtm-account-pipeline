@@ -3,13 +3,14 @@
 For each account: search Wikidata by name, fetch the top candidates, keep the
 one that looks like a company, and prefer the candidate whose official website
 matches the account's domain. Every API response is cached in SQLite, so a
-rerun makes no new calls. Requests run concurrently but capped, and 429/5xx
-responses are retried with backoff (honouring Retry-After).
+rerun makes no new calls. Calls are throttled to a minimum gap, and a 429 or
+5xx pauses every caller (honouring Retry-After) before retrying with backoff.
 """
 import asyncio
 import json
 import logging
 import sqlite3
+import time
 
 import httpx
 from tenacity import AsyncRetrying, retry_if_exception, stop_after_attempt, wait_exponential
@@ -34,7 +35,7 @@ def _wait(retry_state) -> float:
     exc = retry_state.outcome.exception()
     if isinstance(exc, RetryableError) and exc.retry_after:
         return min(exc.retry_after, 60)
-    return wait_exponential(multiplier=1, max=30)(retry_state)
+    return wait_exponential(multiplier=2, min=2, max=60)(retry_state)
 
 
 class WikidataClient:
@@ -44,6 +45,21 @@ class WikidataClient:
         self.api_calls = 0
         self.cache_hits = 0
         self.retries = 0
+        self.throttled = 0
+        self._gate = asyncio.Lock()
+        self._next_call = 0.0
+
+    async def _wait_turn(self) -> None:
+        """Space calls out by ENRICH_MIN_INTERVAL; a 429 pushes the next slot back for everyone."""
+        async with self._gate:
+            delay = self._next_call - time.monotonic()
+            if delay > 0:
+                await asyncio.sleep(delay)
+            self._next_call = time.monotonic() + config.ENRICH_MIN_INTERVAL
+
+    def _back_off(self, seconds: float) -> None:
+        self.throttled += 1
+        self._next_call = max(self._next_call, time.monotonic() + seconds)
 
     def _cached(self, key: str):
         row = self.con.execute("SELECT response FROM enrichment_cache WHERE cache_key = ?", (key,)).fetchone()
@@ -53,24 +69,27 @@ class WikidataClient:
         if (hit := self._cached(key)) is not None:
             self.cache_hits += 1
             return hit
-        params = {**params, "format": "json", "maxlag": "5"}
+        params = {**params, "format": "json"}
         async for attempt in AsyncRetrying(
-            stop=stop_after_attempt(5), wait=_wait, reraise=True,
+            stop=stop_after_attempt(6), wait=_wait, reraise=True,
             retry=retry_if_exception(lambda e: isinstance(e, (RetryableError, httpx.TransportError))),
         ):
             with attempt:
                 if attempt.retry_state.attempt_number > 1:
                     self.retries += 1
                 async with self.sem:
+                    await self._wait_turn()
                     self.api_calls += 1
                     resp = await self.http.get(config.WIKIDATA_API, params=params)
                 if resp.status_code == 429 or resp.status_code >= 500:
                     ra = resp.headers.get("Retry-After")
-                    raise RetryableError(f"HTTP {resp.status_code}", float(ra) if ra and ra.isdigit() else None)
+                    wait = float(ra) if ra and ra.isdigit() else 10.0
+                    self._back_off(wait)
+                    raise RetryableError(f"HTTP {resp.status_code}", wait)
                 resp.raise_for_status()
                 data = resp.json()
-                if data.get("error", {}).get("code") == "maxlag":
-                    raise RetryableError("maxlag", 5)
+                if "error" in data:
+                    raise RetryableError(f"API error {data['error'].get('code')}", 10.0)
         self.con.execute("INSERT OR REPLACE INTO enrichment_cache (cache_key, response) VALUES (?,?)",
                          (key, json.dumps(data)))
         self.con.commit()
@@ -223,6 +242,7 @@ async def _run(con: sqlite3.Connection, http: httpx.AsyncClient | None) -> dict:
         "with_revenue": con.execute("SELECT COUNT(*) FROM enrichment WHERE revenue_usd IS NOT NULL").fetchone()[0],
         "with_industry": con.execute("SELECT COUNT(*) FROM enrichment WHERE industry IS NOT NULL").fetchone()[0],
         "api_calls": client.api_calls, "cache_hits": client.cache_hits, "retries": client.retries,
+        "rate_limited": client.throttled,
         "failures": failures,
     }
     log.info("enrich %s", stats)
