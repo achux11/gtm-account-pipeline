@@ -1,0 +1,121 @@
+first_name,last_name,email,company,website,message,submitted_at,simulated
+Kimberly,Henson,kimberly.henson@nestle.com,  Nestlé ,https://www.nestle.com/,Can you send pricing?,2026-12-19,true
+Matthew,Moore,matthew.moore@paccar.com,Paccar Corp,PACCAR.COM,Can you send pricing?,2026-10-28,true
+Laura,Jackson,laura.jackson@snowflake.com,SNOWFLAKE,http://snowflake.com,Curious how agents handle three-way match exceptions.,2026-11-22,true
+Nicole,Suarez,nicole.suarez@southerncompany.com,SOUTHERN COMPANY,http://southerncompany.com,Exploring automation for vendor onboarding and compliance checks.,2026-12-02,true
+Joshua,Walker,joshua.walker@adm.com,archer daniels midland,www.adm.com,Curious how agents handle three-way match exceptions.,2026-11-22,true
+Jennifer,Evans,jennifer.evans@colgatepalmolive.com,COLGATE-PALMOLIVE,,Exploring automation for vendor onboarding and compliance checks.,2026-11-30,true
+Nancy,Baker,nancy.baker@jpmorganchase.com,JPMorganChase,jpmorganchase.com,Can you send pricing?,2026-12-15,true
+Ronald,Smith,ronald.smith@merck.com,Merck&Co.,http://merck.com,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-10-16,true
+Maria,Montgomery,maria.montgomery@outlook.com,DuPont Corporation,,Our demand planning team spends days reconciling spreadsheets.,2026-10-02,true
+Johnny,Miller,johnny.miller@walmart.com,walmart,https://www.walmart.com/,"Just browsing, saw your talk.",2026-10-13,true
+Angela,Higgins,angela.higgins@gmail.com,  Boeing ,,Interested in speeding up our month-end close across 40 entities.,2026-10-11,true
+Collin,Jordan,collin.jordan@generalmills.com,General Mills Corp,http://generalmills.com,Interested in speeding up our month-end close across 40 entities.,2026-11-23,true
+Daniel,Hamilton,daniel.hamilton@sweetgreen.com,sweetgreen,SWEETGREEN.COM,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-15,true
+Amanda,Dudley,amanda.dudley@cardinalhealth.com,Cardinal Health Corporation,https://www.cardinalhealth.com/,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-18,true
+Daniel,Tran,daniel.tran@pinterest.com,pinterest,pinterest.com,Our demand planning team spends days reconciling spreadsheets.,2026-11-25,true
+Lindsay,Blair,lindsay.blair@cummins.com,cummins,http://cummins.com,"Just browsing, saw your talk.",2026-12-01,true
+Melissa,Cannon,melissa.cannon@hess.com,Hess,https://www.hess.com/,Our demand planning team spends days reconciling spreadsheets.,2026-10-14,true
+Katie,Boyd,katie.boyd@nike.com,Nike,www.nike.com,Exploring automation for vendor onboarding and compliance checks.,2026-11-18,true
+Nicholas,Arnold,nicholas.arnold@oxy.com,"Occidental Petroleum, LLC",www.oxy.com,Our demand planning team spends days reconciling spreadsheets.,2026-11-29,true
+Robert,Adkins,robert.adkins@siemens.com,siemens,http://siemens.com,"Just browsing, saw your talk.",2026-10-10,true
+Robert,Silva,robert.silva@warbyparker.com,Warby Parker Corporation,https://www.warbyparker.com/,Exploring automation for vendor onboarding and compliance checks.,2026-12-05,true
+Jeffrey,Lawrence,jeffrey.lawrence@outlook.com,ExxonMobil,,"Just browsing, saw your talk.",2026-12-17,true
+Amber,Blair,amber.blair@cardinalhealth.com,Cardinal Health Inc.,https://www.cardinalhealth.com/,"Just browsing, saw your talk.",2026-10-09,true
+Nicholas,Galloway,nicholas.galloway@pepsico.com,PepsiCo,PEPSICO.COM,Exploring automation for vendor onboarding and compliance checks.,2026-10-03,true
+Laura,Henderson,laura.henderson@chevron.com,Chevron,chevron.com,"Just browsing, saw your talk.",2026-10-25,true
+Kevin,Kelley,kevin.kelley@jnj.com,Johnson & Johnson Corp,www.jnj.com,"Just browsing, saw your talk.",2026-11-24,true
+Leslie,Adams,leslie.adams@oxy.com,Occidental Petroleum,http://oxy.com,Our demand planning team spends days reconciling spreadsheets.,2026-12-16,true
+Jasmine,Brown,jasmine.brown@homedepot.com,HOME DEPOT,,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-01,true
+Leah,Shields,leah.shields@target.com,TargetCorporation,https://www.target.com/,Can you send pricing?,2026-11-27,true
+Judy,Lambert,judy.lambert@netflix.com,NETFLIX,https://www.netflix.com/,Our demand planning team spends days reconciling spreadsheets.,2026-10-07,true
+Lisa,Adams,lisa.adams@mondelezinternational.com,mondelez international,https://www.mondelezinternational.com/,Can you send pricing?,2026-11-25,true
+Susan,Cowan,susan.cowan@hess.com,hess,HESS.COM,Exploring automation for vendor onboarding and compliance checks.,2026-11-20,true
+Robert,Ramirez,robert.ramirez@gm.com,  General Motors ,GM.COM,"Just browsing, saw your talk.",2026-10-09,true
+Scott,Callahan,scott.callahan@hess.com,Hess,https://www.hess.com/,Exploring automation for vendor onboarding and compliance checks.,2026-12-01,true
+Eric,Yu,eric.yu@3m.com,3M,http://3m.com,"Just browsing, saw your talk.",2026-12-08,true
+Patricia,Salazar,patricia.salazar@gmail.com,JPMORGAN CHASE,,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-18,true
+John,Leblanc,john.leblanc@whirlpool.com,Whirlpool,,Exploring automation for vendor onboarding and compliance checks.,2026-10-10,true
+Jennifer,Wagner,jennifer.wagner@shell.com,Shell,www.shell.com,We match thousands of supplier invoices by hand every month and want to automate it.,2026-12-18,true
+Janet,Williams,janet.williams@snowflake.com,Snowflake,SNOWFLAKE.COM,Interested in speeding up our month-end close across 40 entities.,2026-12-02,true
+Darlene,Ross,darlene.ross@sweetgreen.com,Sweetgreen,,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-28,true
+Steven,Torres,steven.torres@chevron.com,CHEVRON,http://chevron.com,Our demand planning team spends days reconciling spreadsheets.,2026-11-04,true
+Jeffrey,Robinson,jeffrey.robinson@abbvie.com,ABBVIE,abbvie.com,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-30,true
+Jesse,Benson,jesse.benson@colgatepalmolive.com,Colgate-Palmolive,www.colgatepalmolive.com,Exploring automation for vendor onboarding and compliance checks.,2026-11-10,true
+Monica,Garrison,monica.garrison@snowflake.com,Snowflake,https://www.snowflake.com/,Exploring automation for vendor onboarding and compliance checks.,2026-10-28,true
+Rodney,Owens,rodney.owens@outlook.com,  Siemens ,,Exploring automation for vendor onboarding and compliance checks.,2026-12-07,true
+Veronica,Bowman,veronica.bowman@goldmansachs.com,Goldman Sachs,goldmansachs.com,Can you send pricing?,2026-12-05,true
+Daniel,Burton,daniel.burton@bp.com,BP,bp.com,Curious how agents handle three-way match exceptions.,2026-10-09,true
+Dennis,Wilson,dennis.wilson@whirlpool.com,Whirlpool Inc.,WHIRLPOOL.COM,We match thousands of supplier invoices by hand every month and want to automate it.,2026-12-16,true
+Tanya,House,tanya.house@ford.com,  Ford Motor Company ,FORD.COM,Can you send pricing?,2026-11-20,true
+Lisa,Evans,lisa.evans@mastercard.com,Mastercard,www.mastercard.com,Interested in speeding up our month-end close across 40 entities.,2026-12-06,true
+Megan,Parsons,megan.parsons@halliburton.com,HALLIBURTON,HALLIBURTON.COM,Our demand planning team spends days reconciling spreadsheets.,2026-11-26,true
+Chris,Mitchell,chris.mitchell@gmail.com,boeing,,Curious how agents handle three-way match exceptions.,2026-11-04,true
+Rita,Harrell,rita.harrell@tysonfoods.com,Tyson Foods Inc.,https://www.tysonfoods.com/,Can you send pricing?,2026-11-28,true
+Danielle,Johnson,danielle.johnson@zoom.com,Zoom Corp,zoom.com,Can you send pricing?,2026-12-17,true
+David,Fisher,david.fisher@jpmorganchase.com,"JPMorgan Chase, LLC",http://jpmorganchase.com,Our demand planning team spends days reconciling spreadsheets.,2026-10-22,true
+Jeffery,Wagner,jeffery.wagner@shell.com,shell,,Curious how agents handle three-way match exceptions.,2026-12-04,true
+Samuel,Holmes,samuel.holmes@unilever.com,Unilever,,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-13,true
+Pamela,Sanchez,pamela.sanchez@bp.com,BP Corporation,bp.com,Can you send pricing?,2026-11-08,true
+Mark,Lin,mark.lin@lockheedmartin.com,LockheedMartin,http://lockheedmartin.com,Exploring automation for vendor onboarding and compliance checks.,2026-11-04,true
+Aaron,Frost,aaron.frost@chevron.com,  Chevron ,chevron.com,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-28,true
+Joseph,Jacobs,joseph.jacobs@netflix.com,NETFLIX,,Interested in speeding up our month-end close across 40 entities.,2026-10-22,true
+Tanner,Anderson,tanner.anderson@costco.com,Costco Corporation,http://costco.com,"Just browsing, saw your talk.",2026-12-08,true
+Elizabeth,Mcmillan,elizabeth.mcmillan@nucor.com,Nucor,NUCOR.COM,We match thousands of supplier invoices by hand every month and want to automate it.,2026-12-06,true
+Thomas,Green,thomas.green@bakerhughes.com,baker hughes,www.bakerhughes.com,Exploring automation for vendor onboarding and compliance checks.,2026-10-07,true
+Kenneth,Fowler,kenneth.fowler@adobe.com,Adobe,https://www.adobe.com/,Interested in speeding up our month-end close across 40 entities.,2026-12-10,true
+Andrew,Hickman,andrew.hickman@chevron.com,Chevron Inc.,,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-20,true
+Joe,Wilson,joe.wilson@target.com,Target Corporation Corp,www.target.com,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-07,true
+Richard,Martin,richard.martin@gmail.com,jpmorgan chase,,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-18,true
+Joseph,Wright,joseph.wright@target.com,Target Corporation Corporation,,Interested in speeding up our month-end close across 40 entities.,2026-10-31,true
+Thomas,Pierce,thomas.pierce@lockheedmartin.com,LOCKHEED MARTIN,https://www.lockheedmartin.com/,Our demand planning team spends days reconciling spreadsheets.,2026-10-03,true
+Wendy,Rice,wendy.rice@kroger.com,Kroger Corporation,KROGER.COM,"Just browsing, saw your talk.",2026-12-08,true
+Amanda,Ball,amanda.ball@dow.com,DOW,http://dow.com,Interested in speeding up our month-end close across 40 entities.,2026-10-15,true
+George,Daniel,george.daniel@kroger.com,Kroger Corp,KROGER.COM,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-17,true
+Brandy,Dominguez,brandy.dominguez@mastercard.com,Mastercard Corporation,mastercard.com,Our demand planning team spends days reconciling spreadsheets.,2026-12-03,true
+Stephen,Solis,stephen.solis@dupont.com,DuPont Corp,dupont.com,Can you send pricing?,2026-10-28,true
+Melissa,Ashley,melissa.ashley@lowes.com,Lowe's,https://www.lowes.com/,Curious how agents handle three-way match exceptions.,2026-12-10,true
+Andrew,Ryan,andrew.ryan@yahoo.com,JPMorgan Chase,,Exploring automation for vendor onboarding and compliance checks.,2026-11-26,true
+Robert,Johnson,robert.johnson@fcx.com,Freeport-McMoRan Corp,www.fcx.com,Can you send pricing?,2026-10-23,true
+Kimberly,Moreno,kimberly.moreno@kroger.com,KROGER,http://kroger.com,Can you send pricing?,2026-10-01,true
+Joseph,Davidson,joseph.davidson@outlook.com,Zoom,,Curious how agents handle three-way match exceptions.,2026-12-15,true
+Michael,Molina,michael.molina@unilever.com,Unilever,www.unilever.com,Interested in speeding up our month-end close across 40 entities.,2026-10-07,true
+Mitchell,Clark,mitchell.clark@pepsico.com,PEPSICO,https://www.pepsico.com/,Can you send pricing?,2026-11-27,true
+Earl,Anderson,earl.anderson@fedex.com,  FedEx ,,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-09,true
+John,Alvarez,john.alvarez@costco.com,Costco Corporation,,"Just browsing, saw your talk.",2026-11-30,true
+Phyllis,Manning,phyllis.manning@ford.com,Ford Motor Company,https://www.ford.com/,Interested in speeding up our month-end close across 40 entities.,2026-11-25,true
+Kyle,Nolan,kyle.nolan@gmail.com,The Hershey Company,,Curious how agents handle three-way match exceptions.,2026-11-21,true
+Thomas,Santana,thomas.santana@coca-colacompany.com,Coca-Cola Company Corp,http://coca-colacompany.com,Curious how agents handle three-way match exceptions.,2026-11-09,true
+Susan,Rogers,susan.rogers@honeywell.com,HONEYWELL,honeywell.com,Interested in speeding up our month-end close across 40 entities.,2026-12-03,true
+Aaron,Nguyen,aaron.nguyen@jpmorganchase.com,JPMorgan Chase Corporation,www.jpmorganchase.com,Exploring automation for vendor onboarding and compliance checks.,2026-10-08,true
+Cindy,Johnson,cindy.johnson@spotify.com,Spotify,SPOTIFY.COM,Can you send pricing?,2026-10-18,true
+Todd,Lewis,todd.lewis@basf.com,BASF,basf.com,Interested in speeding up our month-end close across 40 entities.,2026-11-25,true
+Brian,Silva,brian.silva@southerncompany.com,SouthernCompany,https://www.southerncompany.com/,Interested in speeding up our month-end close across 40 entities.,2026-10-25,true
+Chelsea,Hernandez,chelsea.hernandez@lyondellbasell.com,"LyondellBasell, LLC",LYONDELLBASELL.COM,"Just browsing, saw your talk.",2026-11-16,true
+John,Charles,john.charles@visa.com,Visa,http://visa.com,Curious how agents handle three-way match exceptions.,2026-11-07,true
+Derek,Murray,derek.murray@duolingo.com,Duolingo Corporation,http://duolingo.com,Interested in speeding up our month-end close across 40 entities.,2026-11-12,true
+Melanie,Munoz,melanie.munoz@cardinalhealth.com,CardinalHealth,,Our demand planning team spends days reconciling spreadsheets.,2026-11-04,true
+Jason,Hahn,jason.hahn@zoom.com,Zoom,ZOOM.COM,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-29,true
+Charles,Lewis,charles.lewis@homedepot.com,Home Depot Corporation,,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-10-27,true
+James,Collins,james.collins@target.com,Target Corporation Inc.,www.target.com,Curious how agents handle three-way match exceptions.,2026-11-26,true
+Gregory,Rubio,gregory.rubio@shell.com,Shell,https://www.shell.com/,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-10-22,true
+Joyce,Arnold,joyce.arnold@duke-energy.com,DUKE ENERGY,duke-energy.com,Can you send pricing?,2026-10-21,true
+Jeremy,Whitehead,jeremy.whitehead@mckesson.com,McKesson Corporation,https://www.mckesson.com/,Curious how agents handle three-way match exceptions.,2026-10-10,true
+Eric,Spears,eric.spears@caterpillar.com,Caterpillar,http://caterpillar.com,"Just browsing, saw your talk.",2026-10-16,true
+Elizabeth,Travis,elizabeth.travis@figma.com,figma,https://www.figma.com/,Exploring automation for vendor onboarding and compliance checks.,2026-10-10,true
+Michele,Jones,michele.jones@abbvie.com,"AbbVie, LLC",ABBVIE.COM,Our demand planning team spends days reconciling spreadsheets.,2026-11-12,true
+Kathryn,Ryan,kathryn.ryan@gmail.com,Marathon Petroleum,,Interested in speeding up our month-end close across 40 entities.,2026-11-30,true
+David,Walker,david.walker@fedex.com,FedEx Inc.,www.fedex.com,We match thousands of supplier invoices by hand every month and want to automate it.,2026-10-15,true
+Nancy,Edwards,nancy.edwards@dow.com,Dow Corp,http://dow.com,Can you send pricing?,2026-10-18,true
+Cheryl,Archer,cheryl.archer@tysonfoods.com,Tyson Foods,https://www.tysonfoods.com/,"Just browsing, saw your talk.",2026-11-08,true
+Vincent,White,vincent.white@glossier.com,  Glossier ,http://glossier.com,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-27,true
+Joseph,Bowers,joseph.bowers@spotify.com,Spotify Corp,https://www.spotify.com/,Our demand planning team spends days reconciling spreadsheets.,2026-12-18,true
+Christopher,Robertson,christopher.robertson@oxy.com,Occidental Petroleum Corp,http://oxy.com,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-11-11,true
+Brent,Gray,brent.gray@basf.com,BASF Corp,http://basf.com,Curious how agents handle three-way match exceptions.,2026-10-23,true
+Amy,Morrison,amy.morrison@lyondellbasell.com,  LyondellBasell ,,Exploring automation for vendor onboarding and compliance checks.,2026-10-09,true
+Tracy,Whitehead,tracy.whitehead@pepsico.com,pepsico,PEPSICO.COM,"Just browsing, saw your talk.",2026-10-16,true
+Christopher,Williams,christopher.williams@honeywell.com,Honeywell Inc.,http://honeywell.com,Can you send pricing?,2026-10-19,true
+Eric,Phillips,eric.phillips@sweetgreen.com,Sweetgreen,https://www.sweetgreen.com/,Our demand planning team spends days reconciling spreadsheets.,2026-10-15,true
+Adam,Wise,adam.wise@dow.com,Dow,DOW.COM,Looking at AI for purchase order exceptions after our SAP S/4HANA migration.,2026-10-02,true
+Charles,Ellis,charles.ellis@netflix.com,Netflix,,We match thousands of supplier invoices by hand every month and want to automate it.,2026-11-12,true
+Tammy,Ramirez,tammy.ramirez@airbnb.com,Airbnb,,Our demand planning team spends days reconciling spreadsheets.,2026-10-22,true

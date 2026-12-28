@@ -1,0 +1,355 @@
+first_name,last_name,email,company,title,event,simulated
+Christopher,Lopez,CHRISTOPHER.LOPEZ@COCA-COLACOMPANY.COM,Coca-Cola Company Inc.,Software Engineer,Gartner CFO Summit 2026,true
+Kenneth,Fowler,KENNETH.FOWLER@ADOBE.COM,ADOBE,VP Finance,ProcureCon 2026,true
+Kenneth,Fowler,kenneth.fowler@adobe.com,Adobe Corp,VP Finance,ProcureCon 2026,true
+Robert,Clark,robert.clark@siemens.com,SIEMENS,Shared Services Manager,Gartner CFO Summit 2026,true
+Robert,Clark,robert.clark@siemens.com,Siemens,Shared Services Manager,Gartner CFO Summit 2026,true
+Robert,Clark,robert.clark@siemens.com,Siemens Corp,Shared Services Manager,SAP Sapphire 2026,true
+Kathryn,Ryan,kathryn.ryan@gmail.com,MARATHON PETROLEUM,Marketing Coordinator,SAP Sapphire 2026,true
+Kathryn,Ryan,kathryn.ryan@gmail.com,  Marathon Petroleum ,Marketing Coordinator,Gartner CFO Summit 2026,true
+Matthew,Chapman,matthew.chapman@gmail.com,Bunge Corporation,Procurement Analyst,SAP Sapphire 2026,true
+Matthew,Chapman,matthew.chapman@gmail.com,Bunge,Procurement Analyst,Gartner CFO Summit 2026,true
+Matthew,Chapman,matthew.chapman@gmail.com,  Bunge ,Procurement Analyst,Gartner CFO Summit 2026,true
+Yolanda,Ferrell,yolanda.ferrell@yahoo.com,  BASF ,AP Manager,Gartner CFO Summit 2026,true
+Yolanda,Ferrell,YOLANDA.FERRELL@YAHOO.COM,basf,AP Manager,Gartner CFO Summit 2026,true
+Yolanda,Ferrell,YOLANDA.FERRELL@YAHOO.COM,BASF,AP Manager,Gartner CFO Summit 2026,true
+Brandy,Dominguez,brandy.dominguez@mastercard.com,Mastercard,VP Finance,ProcureCon 2026,true
+Brandy,Dominguez,brandy.dominguez@mastercard.com,Mastercard Inc.,VP Finance,ProcureCon 2026,true
+Brandy,Dominguez,brandy.dominguez@mastercard.com,MASTERCARD,VP Finance,SAP Sapphire 2026,true
+Jonathan,Fletcher,jonathan.fletcher@emerson.com,Emerson Electric,IT Director,SAP Sapphire 2026,true
+James,Collins,james.collins@target.com,TargetCorporation,Software Engineer,SAP Sapphire 2026,true
+Nicole,Suarez,nicole.suarez@southerncompany.com,  Southern Company ,Software Engineer,ProcureCon 2026,true
+Nicole,Suarez,nicole.suarez@southerncompany.com,SouthernCompany,Software Engineer,Gartner CFO Summit 2026,true
+Jessica,Edwards,jessica.edwards@phillips66.com,PHILLIPS 66,Head of Supply Chain,Gartner CFO Summit 2026,true
+Jessica,Edwards,jessica.edwards@phillips66.com,Phillips 66,Head of Supply Chain,ProcureCon 2026,true
+Jessica,Edwards,jessica.edwards@phillips66.com,Phillips 66 Inc.,Head of Supply Chain,SAP Sapphire 2026,true
+Katie,Anderson,katie.anderson@cardinalhealth.com,Cardinal Health,Software Engineer,SAP Sapphire 2026,true
+Spencer,Henderson,SPENCER.HENDERSON@ABBVIE.COM,  AbbVie ,AP Manager,Gartner CFO Summit 2026,true
+Diana,Smith,diana.smith@deere.com,  Deere & Company ,Procurement Analyst,Gartner CFO Summit 2026,true
+Diana,Smith,DIANA.SMITH@DEERE.COM,Deere & Company Inc.,Procurement Analyst,SAP Sapphire 2026,true
+Diana,Smith,diana.smith@deere.com,Deere and Company,Procurement Analyst,SAP Sapphire 2026,true
+John,Foster,john.foster@shell.com,"Shell, LLC",Software Engineer,SAP Sapphire 2026,true
+Robert,Silva,robert.silva@warbyparker.com,warby parker,Finance Transformation Lead,SAP Sapphire 2026,true
+Aaron,Nguyen,aaron.nguyen@jpmorganchase.com,JPMorganChase,IT Director,SAP Sapphire 2026,true
+Aaron,Nguyen,aaron.nguyen@jpmorganchase.com,jpmorgan chase,IT Director,Gartner CFO Summit 2026,true
+Aaron,Nguyen,aaron.nguyen@jpmorganchase.com,"JPMorgan Chase, LLC",IT Director,SAP Sapphire 2026,true
+Brooke,Leonard,brooke.leonard@airbnb.com,AIRBNB,IT Director,SAP Sapphire 2026,true
+Cynthia,Baker,cynthia.baker@hess.com,HESS,Software Engineer,SAP Sapphire 2026,true
+Cynthia,Baker,cynthia.baker@hess.com,Hess,Software Engineer,SAP Sapphire 2026,true
+Cynthia,Baker,CYNTHIA.BAKER@HESS.COM,hess,Software Engineer,ProcureCon 2026,true
+Diana,Foster,DIANA.FOSTER@GMAIL.COM,Warby Parker Inc.,Procurement Analyst,SAP Sapphire 2026,true
+Andrea,Williams,andrea.williams@sweetgreen.com,Sweetgreen,Procurement Analyst,SAP Sapphire 2026,true
+Wendy,Rice,wendy.rice@kroger.com,Kroger Corp,Head of Supply Chain,ProcureCon 2026,true
+Rick,Daniels,RICK.DANIELS@BASF.COM,BASF,VP Finance,SAP Sapphire 2026,true
+Rick,Daniels,rick.daniels@basf.com,BASF,VP Finance,ProcureCon 2026,true
+Rick,Daniels,rick.daniels@basf.com,  BASF ,VP Finance,ProcureCon 2026,true
+Kyle,Nolan,kyle.nolan@gmail.com,The Hershey Company,AP Manager,SAP Sapphire 2026,true
+Cindy,Johnson,cindy.johnson@spotify.com,Spotify Corporation,VP Finance,ProcureCon 2026,true
+Cindy,Johnson,CINDY.JOHNSON@SPOTIFY.COM,Spotify,VP Finance,SAP Sapphire 2026,true
+Kyle,Ortiz,kyle.ortiz@disney.com,WALT DISNEY COMPANY,IT Director,SAP Sapphire 2026,true
+Phyllis,Manning,phyllis.manning@ford.com,  Ford Motor Company ,Finance Transformation Lead,ProcureCon 2026,true
+Leslie,Adams,leslie.adams@oxy.com,Occidental Petroleum Corporation,IT Director,ProcureCon 2026,true
+Leslie,Adams,leslie.adams@oxy.com,Occidental Petroleum,IT Director,ProcureCon 2026,true
+Leslie,Adams,leslie.adams@oxy.com,Occidental Petroleum,IT Director,ProcureCon 2026,true
+Caitlin,Dodson,caitlin.dodson@dow.com,  Dow ,Director of Procurement,ProcureCon 2026,true
+Nicholas,Arnold,nicholas.arnold@oxy.com,occidental petroleum,Marketing Coordinator,Gartner CFO Summit 2026,true
+Thomas,Pierce,thomas.pierce@lockheedmartin.com,Lockheed Martin Corporation,AP Manager,Gartner CFO Summit 2026,true
+Aaron,Mitchell,aaron.mitchell@colgatepalmolive.com,Colgate-Palmolive Corp,AP Manager,ProcureCon 2026,true
+Laura,Jackson,laura.jackson@snowflake.com,SNOWFLAKE,VP Finance,ProcureCon 2026,true
+John,Charles,JOHN.CHARLES@VISA.COM,Visa,Shared Services Manager,SAP Sapphire 2026,true
+John,Charles,john.charles@visa.com,Visa Corp,Shared Services Manager,SAP Sapphire 2026,true
+Matthew,Shelton,MATTHEW.SHELTON@SALESFORCE.COM,Salesforce,Procurement Analyst,ProcureCon 2026,true
+Matthew,Shelton,matthew.shelton@salesforce.com,Salesforce,Procurement Analyst,Gartner CFO Summit 2026,true
+Matthew,Shelton,matthew.shelton@salesforce.com,  Salesforce ,Procurement Analyst,Gartner CFO Summit 2026,true
+Lindsey,Lee,lindsey.lee@caterpillar.com,"Caterpillar, LLC",Shared Services Manager,Gartner CFO Summit 2026,true
+Thomas,Santana,THOMAS.SANTANA@COCA-COLACOMPANY.COM,Coca-ColaCompany,Software Engineer,SAP Sapphire 2026,true
+Joseph,Mahoney,joseph.mahoney@dow.com,dow,AP Manager,SAP Sapphire 2026,true
+Chad,Hodges,chad.hodges@paccar.com,Paccar Corp,IT Director,SAP Sapphire 2026,true
+Robert,Soto,robert.soto@outlook.com,Netflix Corporation,Marketing Coordinator,ProcureCon 2026,true
+Danielle,Johnson,danielle.johnson@zoom.com,  Zoom ,Procurement Analyst,ProcureCon 2026,true
+Danielle,Johnson,DANIELLE.JOHNSON@ZOOM.COM,  Zoom ,Procurement Analyst,ProcureCon 2026,true
+Danielle,Johnson,danielle.johnson@zoom.com,ZOOM,Procurement Analyst,Gartner CFO Summit 2026,true
+Rodney,Lewis,rodney.lewis@outlook.com,Cardinal Health Corp,Head of Supply Chain,SAP Sapphire 2026,true
+Amanda,Ball,amanda.ball@dow.com,"Dow, LLC",Procurement Analyst,ProcureCon 2026,true
+Samuel,Holmes,SAMUEL.HOLMES@UNILEVER.COM,  Unilever ,Finance Transformation Lead,SAP Sapphire 2026,true
+Samuel,Holmes,SAMUEL.HOLMES@UNILEVER.COM,Unilever,Finance Transformation Lead,SAP Sapphire 2026,true
+Karen,Carrillo,karen.carrillo@glossier.com,Glossier Corp,Shared Services Manager,SAP Sapphire 2026,true
+Karen,Carrillo,karen.carrillo@glossier.com,Glossier Corp,Shared Services Manager,ProcureCon 2026,true
+Rebecca,Gardner,REBECCA.GARDNER@COSTCO.COM,Costco,Finance Transformation Lead,SAP Sapphire 2026,true
+Rebecca,Gardner,REBECCA.GARDNER@COSTCO.COM,"Costco, LLC",Finance Transformation Lead,SAP Sapphire 2026,true
+Rebecca,Gardner,rebecca.gardner@costco.com,Costco Inc.,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Ronald,Smith,ronald.smith@merck.com,Merck and Co.,Procurement Analyst,Gartner CFO Summit 2026,true
+Ronald,Smith,ronald.smith@merck.com,Merck&Co.,Procurement Analyst,SAP Sapphire 2026,true
+Jeffrey,Velasquez,jeffrey.velasquez@slb.com,SLB Inc.,Head of Supply Chain,ProcureCon 2026,true
+Leslie,Walton,leslie.walton@blueapron.com,  Blue Apron ,IT Director,Gartner CFO Summit 2026,true
+Leslie,Walton,LESLIE.WALTON@BLUEAPRON.COM,Blue Apron Corporation,IT Director,ProcureCon 2026,true
+Leslie,Walton,LESLIE.WALTON@BLUEAPRON.COM,blue apron,IT Director,Gartner CFO Summit 2026,true
+Robin,Ellis,robin.ellis@deere.com,Deere & Company Inc.,Shared Services Manager,Gartner CFO Summit 2026,true
+Eric,Yu,ERIC.YU@3M.COM,3M,AP Manager,ProcureCon 2026,true
+Dennis,Wilson,DENNIS.WILSON@WHIRLPOOL.COM,Whirlpool Corporation,Software Engineer,ProcureCon 2026,true
+Dennis,Wilson,dennis.wilson@whirlpool.com,Whirlpool,Software Engineer,ProcureCon 2026,true
+Jeffrey,Robinson,JEFFREY.ROBINSON@ABBVIE.COM,AbbVie,Controller,Gartner CFO Summit 2026,true
+Collin,Jordan,collin.jordan@generalmills.com,General Mills,Software Engineer,Gartner CFO Summit 2026,true
+Selena,Duncan,selena.duncan@fedex.com,FedEx Corporation,Head of Supply Chain,ProcureCon 2026,true
+Selena,Duncan,selena.duncan@fedex.com,FedEx Inc.,Head of Supply Chain,SAP Sapphire 2026,true
+Selena,Duncan,selena.duncan@fedex.com,FedEx Corp,Head of Supply Chain,SAP Sapphire 2026,true
+Michael,Molina,michael.molina@unilever.com,Unilever Corp,Finance Transformation Lead,SAP Sapphire 2026,true
+Michael,Molina,michael.molina@unilever.com,Unilever,Finance Transformation Lead,SAP Sapphire 2026,true
+Michael,Molina,michael.molina@unilever.com,Unilever Corporation,Finance Transformation Lead,ProcureCon 2026,true
+Raven,Gilbert,raven.gilbert@cargill.com,Cargill Inc.,AP Manager,ProcureCon 2026,true
+Joseph,Jacobs,joseph.jacobs@netflix.com,NETFLIX,Procurement Analyst,SAP Sapphire 2026,true
+John,Leblanc,john.leblanc@whirlpool.com,Whirlpool,Procurement Analyst,ProcureCon 2026,true
+John,Leblanc,JOHN.LEBLANC@WHIRLPOOL.COM,Whirlpool Corp,Procurement Analyst,Gartner CFO Summit 2026,true
+John,Leblanc,john.leblanc@whirlpool.com,  Whirlpool ,Procurement Analyst,SAP Sapphire 2026,true
+Melissa,Ashley,MELISSA.ASHLEY@LOWES.COM,Lowe's Inc.,Shared Services Manager,SAP Sapphire 2026,true
+Michele,Jones,michele.jones@abbvie.com,  AbbVie ,Controller,SAP Sapphire 2026,true
+Derek,Murray,derek.murray@duolingo.com,  Duolingo ,Marketing Coordinator,Gartner CFO Summit 2026,true
+Sydney,Baker,sydney.baker@target.com,"Target Corporation, LLC",Shared Services Manager,Gartner CFO Summit 2026,true
+Sydney,Baker,sydney.baker@target.com,"Target Corporation, LLC",Shared Services Manager,ProcureCon 2026,true
+Kimberly,Moreno,kimberly.moreno@kroger.com,  Kroger ,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Kimberly,Moreno,KIMBERLY.MORENO@KROGER.COM,Kroger,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Kimberly,Moreno,kimberly.moreno@kroger.com,Kroger Inc.,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Dana,Green,DANA.GREEN@NESTLE.COM,Nestlé,CFO,SAP Sapphire 2026,true
+Dana,Green,dana.green@nestle.com,Nestlé,CFO,SAP Sapphire 2026,true
+Dana,Green,DANA.GREEN@NESTLE.COM,Nestlé Inc.,CFO,SAP Sapphire 2026,true
+Melissa,Cannon,melissa.cannon@hess.com,Hess,Shared Services Manager,Gartner CFO Summit 2026,true
+Chelsea,Hernandez,chelsea.hernandez@lyondellbasell.com,LyondellBasell,CFO,Gartner CFO Summit 2026,true
+Chelsea,Hernandez,chelsea.hernandez@lyondellbasell.com,"LyondellBasell, LLC",CFO,ProcureCon 2026,true
+Joseph,Bowers,joseph.bowers@spotify.com,Spotify,Shared Services Manager,ProcureCon 2026,true
+Matthew,Moore,matthew.moore@paccar.com,Paccar,IT Director,SAP Sapphire 2026,true
+Jeremy,Whitehead,jeremy.whitehead@mckesson.com,McKesson,IT Director,ProcureCon 2026,true
+Alexandra,Donovan,ALEXANDRA.DONOVAN@SWEETGREEN.COM,Sweetgreen,IT Director,Gartner CFO Summit 2026,true
+Tanner,Anderson,tanner.anderson@costco.com,COSTCO,Procurement Analyst,Gartner CFO Summit 2026,true
+Tanner,Anderson,tanner.anderson@costco.com,Costco Inc.,Procurement Analyst,Gartner CFO Summit 2026,true
+Tanner,Anderson,tanner.anderson@costco.com,Costco Corp,Procurement Analyst,ProcureCon 2026,true
+Scott,Callahan,SCOTT.CALLAHAN@HESS.COM,  Hess ,Director of Procurement,ProcureCon 2026,true
+Scott,Callahan,scott.callahan@hess.com,Hess Corp,Director of Procurement,SAP Sapphire 2026,true
+Scott,Callahan,scott.callahan@hess.com,Hess Corporation,Director of Procurement,Gartner CFO Summit 2026,true
+Shelby,Byrd,shelby.byrd@bp.com,  BP ,CFO,ProcureCon 2026,true
+Steven,Torres,steven.torres@chevron.com,"Chevron, LLC",Finance Transformation Lead,ProcureCon 2026,true
+Kristin,Rodriguez,kristin.rodriguez@visa.com,Visa Inc.,Head of Supply Chain,ProcureCon 2026,true
+Elizabeth,Travis,ELIZABETH.TRAVIS@FIGMA.COM,Figma,Marketing Coordinator,Gartner CFO Summit 2026,true
+Elizabeth,Travis,elizabeth.travis@figma.com,  Figma ,Marketing Coordinator,Gartner CFO Summit 2026,true
+Charles,Ellis,charles.ellis@netflix.com,  Netflix ,CFO,ProcureCon 2026,true
+Lisa,Smith,lisa.smith@gmail.com,Cargill Corporation,Head of Supply Chain,ProcureCon 2026,true
+Megan,Parsons,MEGAN.PARSONS@HALLIBURTON.COM,Halliburton Inc.,IT Director,SAP Sapphire 2026,true
+Charles,Lewis,charles.lewis@homedepot.com,Home Depot,IT Director,SAP Sapphire 2026,true
+Mary,Aguilar,mary.aguilar@conocophillips.com,CONOCOPHILLIPS,VP Finance,SAP Sapphire 2026,true
+Jason,Anderson,jason.anderson@valero.com,Valero Energy,Procurement Analyst,ProcureCon 2026,true
+Mitchell,Clark,mitchell.clark@pepsico.com,PepsiCo,Finance Transformation Lead,SAP Sapphire 2026,true
+Mitchell,Clark,mitchell.clark@pepsico.com,"PepsiCo, LLC",Finance Transformation Lead,SAP Sapphire 2026,true
+Mitchell,Clark,mitchell.clark@pepsico.com,PEPSICO,Finance Transformation Lead,SAP Sapphire 2026,true
+Brian,Silva,brian.silva@southerncompany.com,"Southern Company, LLC",AP Manager,SAP Sapphire 2026,true
+Sheila,Wilson,SHEILA.WILSON@ALLBIRDS.COM,Allbirds Corp,AP Manager,ProcureCon 2026,true
+Sheila,Wilson,sheila.wilson@allbirds.com,Allbirds,AP Manager,ProcureCon 2026,true
+Destiny,Smith,destiny.smith@disney.com,Walt Disney Company,VP Finance,SAP Sapphire 2026,true
+Scott,Lewis,scott.lewis@generalmills.com,General Mills,Head of Supply Chain,SAP Sapphire 2026,true
+Scott,Lewis,scott.lewis@generalmills.com,"General Mills, LLC",Head of Supply Chain,Gartner CFO Summit 2026,true
+Scott,Lewis,scott.lewis@generalmills.com,General Mills Inc.,Head of Supply Chain,Gartner CFO Summit 2026,true
+Patricia,Miller,patricia.miller@mckesson.com,MCKESSON,Marketing Coordinator,SAP Sapphire 2026,true
+Patricia,Miller,patricia.miller@mckesson.com,MCKESSON,Marketing Coordinator,Gartner CFO Summit 2026,true
+Patricia,Miller,PATRICIA.MILLER@MCKESSON.COM,McKesson,Marketing Coordinator,Gartner CFO Summit 2026,true
+Nancy,Edwards,nancy.edwards@dow.com,Dow,Controller,SAP Sapphire 2026,true
+Nancy,Edwards,nancy.edwards@dow.com,DOW,Controller,Gartner CFO Summit 2026,true
+Nancy,Edwards,nancy.edwards@dow.com,Dow,Controller,SAP Sapphire 2026,true
+Nicholas,Galloway,NICHOLAS.GALLOWAY@PEPSICO.COM,pepsico,CFO,Gartner CFO Summit 2026,true
+Nicholas,Galloway,nicholas.galloway@pepsico.com,PepsiCo,CFO,Gartner CFO Summit 2026,true
+Monica,Garrison,monica.garrison@snowflake.com,Snowflake Corp,Head of Supply Chain,SAP Sapphire 2026,true
+Joseph,Wright,joseph.wright@target.com,Target Corporation Corp,VP Finance,SAP Sapphire 2026,true
+Joseph,Wright,JOSEPH.WRIGHT@TARGET.COM,Target Corporation,VP Finance,ProcureCon 2026,true
+Michelle,Ray,michelle.ray@3m.com,3M,AP Manager,SAP Sapphire 2026,true
+Amy,Morrison,amy.morrison@lyondellbasell.com,LyondellBasell,Procurement Analyst,ProcureCon 2026,true
+Christopher,Tucker,christopher.tucker@nucor.com,Nucor,AP Manager,Gartner CFO Summit 2026,true
+Thomas,Mueller,THOMAS.MUELLER@SIEMENS.COM,Siemens,IT Director,SAP Sapphire 2026,true
+Thomas,Mueller,thomas.mueller@siemens.com,SIEMENS,IT Director,ProcureCon 2026,true
+Thomas,Mueller,thomas.mueller@siemens.com,"Siemens, LLC",IT Director,ProcureCon 2026,true
+Eric,Spears,ERIC.SPEARS@CATERPILLAR.COM,Caterpillar Inc.,Director of Procurement,SAP Sapphire 2026,true
+Eric,Spears,eric.spears@caterpillar.com,Caterpillar,Director of Procurement,SAP Sapphire 2026,true
+Melinda,Martin,melinda.martin@glossier.com,"Glossier, LLC",Finance Transformation Lead,Gartner CFO Summit 2026,true
+Melinda,Martin,MELINDA.MARTIN@GLOSSIER.COM,Glossier,Finance Transformation Lead,ProcureCon 2026,true
+Janet,Williams,JANET.WILLIAMS@SNOWFLAKE.COM,Snowflake,Procurement Analyst,ProcureCon 2026,true
+Janet,Williams,janet.williams@snowflake.com,SNOWFLAKE,Procurement Analyst,Gartner CFO Summit 2026,true
+Janet,Williams,janet.williams@snowflake.com,"Snowflake, LLC",Procurement Analyst,Gartner CFO Summit 2026,true
+Tara,White,tara.white@lyondellbasell.com,LYONDELLBASELL,Finance Transformation Lead,ProcureCon 2026,true
+Elizabeth,Mcmillan,elizabeth.mcmillan@nucor.com,Nucor Corp,Procurement Analyst,SAP Sapphire 2026,true
+Michael,Jones,michael.jones@colgatepalmolive.com,Colgate-Palmolive,Software Engineer,ProcureCon 2026,true
+Michael,Jones,MICHAEL.JONES@COLGATEPALMOLIVE.COM,Colgate-Palmolive,Software Engineer,SAP Sapphire 2026,true
+Michael,Jones,michael.jones@colgatepalmolive.com,Colgate-Palmolive Corp,Software Engineer,Gartner CFO Summit 2026,true
+Jennifer,Evans,jennifer.evans@colgatepalmolive.com,Colgate-Palmolive,Marketing Coordinator,Gartner CFO Summit 2026,true
+Emily,Evans,emily.evans@unilever.com,  Unilever ,AP Manager,SAP Sapphire 2026,true
+Daniel,Tran,daniel.tran@pinterest.com,Pinterest Corp,AP Manager,SAP Sapphire 2026,true
+Daniel,Tran,DANIEL.TRAN@PINTEREST.COM,Pinterest,AP Manager,Gartner CFO Summit 2026,true
+Daniel,Tran,daniel.tran@pinterest.com,PINTEREST,AP Manager,ProcureCon 2026,true
+Catherine,Dixon,catherine.dixon@kraftheinzcompany.com,Kraft Heinz,Head of Supply Chain,ProcureCon 2026,true
+Catherine,Dixon,CATHERINE.DIXON@KRAFTHEINZCOMPANY.COM,KRAFT HEINZ,Head of Supply Chain,SAP Sapphire 2026,true
+Chris,Mitchell,CHRIS.MITCHELL@GMAIL.COM,boeing,CFO,SAP Sapphire 2026,true
+Chris,Mitchell,chris.mitchell@gmail.com,Boeing,CFO,Gartner CFO Summit 2026,true
+Kathleen,Gray,kathleen.gray@basf.com,BASF,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Amber,Blair,AMBER.BLAIR@CARDINALHEALTH.COM,  Cardinal Health ,Software Engineer,SAP Sapphire 2026,true
+Johnny,Miller,johnny.miller@walmart.com,Walmart,CFO,ProcureCon 2026,true
+Craig,Ramirez,craig.ramirez@outlook.com,DuPont Corp,VP Finance,Gartner CFO Summit 2026,true
+Amy,Adkins,amy.adkins@mastercard.com,Mastercard Corporation,Software Engineer,Gartner CFO Summit 2026,true
+Amy,Adkins,amy.adkins@mastercard.com,Mastercard,Software Engineer,ProcureCon 2026,true
+Darlene,Ross,darlene.ross@sweetgreen.com,Sweetgreen,IT Director,Gartner CFO Summit 2026,true
+Darlene,Ross,darlene.ross@sweetgreen.com,Sweetgreen Corporation,IT Director,SAP Sapphire 2026,true
+Christopher,Robertson,christopher.robertson@oxy.com,OCCIDENTAL PETROLEUM,Software Engineer,ProcureCon 2026,true
+Christopher,Robertson,christopher.robertson@oxy.com,Occidental Petroleum,Software Engineer,SAP Sapphire 2026,true
+Wesley,Farrell,wesley.farrell@boeing.com,Boeing Inc.,VP Finance,Gartner CFO Summit 2026,true
+Reginald,Robinson,reginald.robinson@kroger.com,KROGER,Software Engineer,ProcureCon 2026,true
+Reginald,Robinson,reginald.robinson@kroger.com,Kroger,Software Engineer,SAP Sapphire 2026,true
+Reginald,Robinson,reginald.robinson@kroger.com,Kroger Corp,Software Engineer,ProcureCon 2026,true
+Gregory,Rubio,gregory.rubio@shell.com,Shell,CFO,SAP Sapphire 2026,true
+Gregory,Rubio,gregory.rubio@shell.com,Shell Corporation,CFO,Gartner CFO Summit 2026,true
+Debra,Gardner,debra.gardner@jpmorganchase.com,  JPMorgan Chase ,AP Manager,SAP Sapphire 2026,true
+Debra,Gardner,debra.gardner@jpmorganchase.com,JPMORGAN CHASE,AP Manager,ProcureCon 2026,true
+Debra,Gardner,debra.gardner@jpmorganchase.com,JPMorgan Chase,AP Manager,SAP Sapphire 2026,true
+Jasmine,Brown,JASMINE.BROWN@HOMEDEPOT.COM,  Home Depot ,Finance Transformation Lead,Gartner CFO Summit 2026,true
+John,Caldwell,john.caldwell@kroger.com,"Kroger, LLC",CFO,SAP Sapphire 2026,true
+Melanie,Munoz,MELANIE.MUNOZ@CARDINALHEALTH.COM,Cardinal Health,Controller,Gartner CFO Summit 2026,true
+Melanie,Munoz,melanie.munoz@cardinalhealth.com,Cardinal Health,Controller,ProcureCon 2026,true
+Melanie,Munoz,MELANIE.MUNOZ@CARDINALHEALTH.COM,Cardinal Health Corp,Controller,Gartner CFO Summit 2026,true
+Wanda,Santos,wanda.santos@3m.com,3m,VP Finance,SAP Sapphire 2026,true
+Tracey,Garcia,tracey.garcia@slb.com,SLB,Head of Supply Chain,ProcureCon 2026,true
+Robert,Ramirez,robert.ramirez@gm.com,General Motors,AP Manager,Gartner CFO Summit 2026,true
+Robert,Ramirez,robert.ramirez@gm.com,General Motors,AP Manager,SAP Sapphire 2026,true
+Tanya,Riley,tanya.riley@bp.com,BP,Marketing Coordinator,SAP Sapphire 2026,true
+Tanya,Riley,TANYA.RILEY@BP.COM,BP,Marketing Coordinator,Gartner CFO Summit 2026,true
+Tanya,Riley,TANYA.RILEY@BP.COM,BP,Marketing Coordinator,SAP Sapphire 2026,true
+Omar,Smith,omar.smith@marathonpetroleum.com,Marathon Petroleum,Director of Procurement,ProcureCon 2026,true
+Robert,Adkins,robert.adkins@siemens.com,Siemens Inc.,Finance Transformation Lead,SAP Sapphire 2026,true
+Robert,Adkins,robert.adkins@siemens.com,  Siemens ,Finance Transformation Lead,SAP Sapphire 2026,true
+Robert,Adkins,robert.adkins@siemens.com,Siemens,Finance Transformation Lead,SAP Sapphire 2026,true
+Richard,Phillips,richard.phillips@zoom.com,ZOOM,Software Engineer,SAP Sapphire 2026,true
+Laura,Henderson,LAURA.HENDERSON@CHEVRON.COM,Chevron,Shared Services Manager,ProcureCon 2026,true
+Laura,Henderson,laura.henderson@chevron.com,Chevron,Shared Services Manager,SAP Sapphire 2026,true
+Whitney,Hicks,whitney.hicks@jnj.com,Johnson & Johnson,Procurement Analyst,Gartner CFO Summit 2026,true
+Whitney,Hicks,whitney.hicks@jnj.com,Johnson and Johnson,Procurement Analyst,ProcureCon 2026,true
+Whitney,Hicks,whitney.hicks@jnj.com,Johnson & Johnson Corporation,Procurement Analyst,ProcureCon 2026,true
+Christopher,Williams,CHRISTOPHER.WILLIAMS@HONEYWELL.COM,Honeywell Corp,CFO,ProcureCon 2026,true
+Michelle,Cherry,michelle.cherry@pfizer.com,  Pfizer ,VP Finance,ProcureCon 2026,true
+Jason,Murphy,JASON.MURPHY@HOMEDEPOT.COM,HomeDepot,CFO,ProcureCon 2026,true
+Joyce,Arnold,JOYCE.ARNOLD@DUKE-ENERGY.COM,DUKE ENERGY,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Joyce,Arnold,joyce.arnold@duke-energy.com,Duke Energy,Finance Transformation Lead,SAP Sapphire 2026,true
+Joyce,Arnold,joyce.arnold@duke-energy.com,Duke Energy Inc.,Finance Transformation Lead,SAP Sapphire 2026,true
+Russell,Carpenter,russell.carpenter@bayer.com,bayer,Shared Services Manager,Gartner CFO Summit 2026,true
+Jerry,Robinson,jerry.robinson@abbvie.com,AbbVie,Controller,Gartner CFO Summit 2026,true
+Jerry,Robinson,JERRY.ROBINSON@ABBVIE.COM,AbbVie,Controller,Gartner CFO Summit 2026,true
+Jerry,Robinson,JERRY.ROBINSON@ABBVIE.COM,AbbVie Inc.,Controller,ProcureCon 2026,true
+Maria,Kelley,MARIA.KELLEY@YAHOO.COM,  General Motors ,Software Engineer,SAP Sapphire 2026,true
+Maria,Kelley,maria.kelley@yahoo.com,"General Motors, LLC",Software Engineer,SAP Sapphire 2026,true
+Maria,Kelley,MARIA.KELLEY@YAHOO.COM,"General Motors, LLC",Software Engineer,ProcureCon 2026,true
+Veronica,Bowman,veronica.bowman@goldmansachs.com,"Goldman Sachs, LLC",Finance Transformation Lead,SAP Sapphire 2026,true
+Veronica,Bowman,veronica.bowman@goldmansachs.com,Goldman Sachs,Finance Transformation Lead,SAP Sapphire 2026,true
+Veronica,Bowman,VERONICA.BOWMAN@GOLDMANSACHS.COM,  Goldman Sachs ,Finance Transformation Lead,ProcureCon 2026,true
+Andrew,Hickman,andrew.hickman@chevron.com,"Chevron, LLC",Software Engineer,Gartner CFO Summit 2026,true
+Mark,Lin,mark.lin@lockheedmartin.com,Lockheed Martin,Software Engineer,ProcureCon 2026,true
+Mark,Lin,mark.lin@lockheedmartin.com,  Lockheed Martin ,Software Engineer,Gartner CFO Summit 2026,true
+Mark,Lin,mark.lin@lockheedmartin.com,  Lockheed Martin ,Software Engineer,Gartner CFO Summit 2026,true
+Phillip,Elliott,phillip.elliott@cummins.com,Cummins,Finance Transformation Lead,SAP Sapphire 2026,true
+Maria,Montgomery,maria.montgomery@outlook.com,DuPont,Head of Supply Chain,SAP Sapphire 2026,true
+Maria,Montgomery,maria.montgomery@outlook.com,DUPONT,Head of Supply Chain,Gartner CFO Summit 2026,true
+Frank,Gray,frank.gray@ford.com,Ford Motor Company Corp,Software Engineer,Gartner CFO Summit 2026,true
+David,Fisher,david.fisher@jpmorganchase.com,JPMorganChase,Software Engineer,ProcureCon 2026,true
+John,Garcia,john.garcia@paccar.com,Paccar,AP Manager,SAP Sapphire 2026,true
+Elizabeth,Rivera,elizabeth.rivera@netflix.com,NETFLIX,VP Finance,SAP Sapphire 2026,true
+Charles,Ware,charles.ware@lowes.com,Lowe's Corporation,Procurement Analyst,ProcureCon 2026,true
+Rodney,Hill,rodney.hill@allbirds.com,ALLBIRDS,VP Finance,Gartner CFO Summit 2026,true
+Rodney,Hill,rodney.hill@allbirds.com,Allbirds Corp,VP Finance,SAP Sapphire 2026,true
+Loretta,Potter,loretta.potter@3m.com,3M,Shared Services Manager,Gartner CFO Summit 2026,true
+Joshua,Walker,joshua.walker@adm.com,Archer Daniels Midland,Software Engineer,SAP Sapphire 2026,true
+Joshua,Walker,JOSHUA.WALKER@ADM.COM,Archer Daniels Midland Corporation,Software Engineer,ProcureCon 2026,true
+Todd,Lewis,todd.lewis@basf.com,basf,AP Manager,ProcureCon 2026,true
+Todd,Lewis,todd.lewis@basf.com,BASF,AP Manager,Gartner CFO Summit 2026,true
+Andrew,Ryan,andrew.ryan@yahoo.com,  JPMorgan Chase ,Controller,ProcureCon 2026,true
+Andrew,Ryan,andrew.ryan@yahoo.com,JPMorganChase,Controller,SAP Sapphire 2026,true
+Laura,Perez,laura.perez@3m.com,3M Inc.,Head of Supply Chain,ProcureCon 2026,true
+Martin,Galvan,martin.galvan@bakerhughes.com,Baker Hughes Corp,Marketing Coordinator,SAP Sapphire 2026,true
+Richard,Martin,RICHARD.MARTIN@GMAIL.COM,JPMorganChase,Head of Supply Chain,SAP Sapphire 2026,true
+Richard,Martin,richard.martin@gmail.com,JPMorgan Chase Inc.,Head of Supply Chain,SAP Sapphire 2026,true
+Brent,Gray,brent.gray@basf.com,BASF,AP Manager,Gartner CFO Summit 2026,true
+Brent,Gray,brent.gray@basf.com,"BASF, LLC",AP Manager,ProcureCon 2026,true
+Karen,Decker,KAREN.DECKER@OUTLOOK.COM,Deere & Company,Shared Services Manager,Gartner CFO Summit 2026,true
+Karen,Decker,karen.decker@outlook.com,Deere & Company Corp,Shared Services Manager,ProcureCon 2026,true
+Karen,Decker,karen.decker@outlook.com,DEERE & COMPANY,Shared Services Manager,SAP Sapphire 2026,true
+Vincent,White,vincent.white@glossier.com,Glossier,Head of Supply Chain,SAP Sapphire 2026,true
+Vincent,White,VINCENT.WHITE@GLOSSIER.COM,GLOSSIER,Head of Supply Chain,ProcureCon 2026,true
+Vincent,White,vincent.white@glossier.com,Glossier,Head of Supply Chain,ProcureCon 2026,true
+Daniel,Hamilton,DANIEL.HAMILTON@SWEETGREEN.COM,Sweetgreen,Head of Supply Chain,SAP Sapphire 2026,true
+Daniel,Hamilton,daniel.hamilton@sweetgreen.com,"Sweetgreen, LLC",Head of Supply Chain,Gartner CFO Summit 2026,true
+John,Alvarez,john.alvarez@costco.com,"Costco, LLC",Finance Transformation Lead,ProcureCon 2026,true
+Anthony,Day,anthony.day@outlook.com,CardinalHealth,Head of Supply Chain,ProcureCon 2026,true
+Melissa,Jones,melissa.jones@caterpillar.com,"Caterpillar, LLC",Procurement Analyst,Gartner CFO Summit 2026,true
+Melissa,Jones,melissa.jones@caterpillar.com,Caterpillar,Procurement Analyst,Gartner CFO Summit 2026,true
+Melissa,Jones,melissa.jones@caterpillar.com,Caterpillar,Procurement Analyst,Gartner CFO Summit 2026,true
+Shawn,Mckay,shawn.mckay@kroger.com,  Kroger ,Controller,SAP Sapphire 2026,true
+Shawn,Mckay,shawn.mckay@kroger.com,Kroger Inc.,Controller,ProcureCon 2026,true
+Shawn,Mckay,shawn.mckay@kroger.com,"Kroger, LLC",Controller,ProcureCon 2026,true
+Emily,Walker,emily.walker@ford.com,"Ford Motor Company, LLC",Finance Transformation Lead,Gartner CFO Summit 2026,true
+James,Horton,james.horton@oxy.com,"Occidental Petroleum, LLC",Shared Services Manager,Gartner CFO Summit 2026,true
+Tina,Herrera,tina.herrera@bayer.com,bayer,Software Engineer,SAP Sapphire 2026,true
+Judy,Lambert,judy.lambert@netflix.com,Netflix,AP Manager,SAP Sapphire 2026,true
+Judy,Lambert,JUDY.LAMBERT@NETFLIX.COM,Netflix Corp,AP Manager,Gartner CFO Summit 2026,true
+Judy,Lambert,JUDY.LAMBERT@NETFLIX.COM,netflix,AP Manager,Gartner CFO Summit 2026,true
+Adam,Wise,adam.wise@dow.com,Dow,Director of Procurement,ProcureCon 2026,true
+Adam,Wise,adam.wise@dow.com,DOW,Director of Procurement,ProcureCon 2026,true
+Adam,Wise,adam.wise@dow.com,Dow Corp,Director of Procurement,ProcureCon 2026,true
+Tasha,Valencia,tasha.valencia@slb.com,SLB Corp,Head of Supply Chain,SAP Sapphire 2026,true
+Tasha,Valencia,tasha.valencia@slb.com,SLB,Head of Supply Chain,Gartner CFO Summit 2026,true
+Kevin,Kelley,kevin.kelley@jnj.com,  Johnson & Johnson ,IT Director,ProcureCon 2026,true
+Kevin,Kelley,kevin.kelley@jnj.com,Johnson & Johnson Inc.,IT Director,ProcureCon 2026,true
+Kevin,Kelley,kevin.kelley@jnj.com,johnson & johnson,IT Director,Gartner CFO Summit 2026,true
+Christopher,Davis,christopher.davis@mastercard.com,Mastercard Inc.,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Christopher,Davis,christopher.davis@mastercard.com,Mastercard,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Christopher,Davis,christopher.davis@mastercard.com,Mastercard,Finance Transformation Lead,ProcureCon 2026,true
+Lee,Charles,lee.charles@lyondellbasell.com,"LyondellBasell, LLC",Procurement Analyst,ProcureCon 2026,true
+Rachel,Clark,rachel.clark@lockheedmartin.com,Lockheed Martin Corporation,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Rachel,Clark,rachel.clark@lockheedmartin.com,LOCKHEED MARTIN,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Rachel,Clark,RACHEL.CLARK@LOCKHEEDMARTIN.COM,Lockheed Martin,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Daniel,Coleman,daniel.coleman@bunge.com,Bunge,Procurement Analyst,SAP Sapphire 2026,true
+Daniel,Coleman,daniel.coleman@bunge.com,Bunge,Procurement Analyst,Gartner CFO Summit 2026,true
+Daniel,Burton,daniel.burton@bp.com,BP,Controller,SAP Sapphire 2026,true
+Daniel,Burton,daniel.burton@bp.com,"BP, LLC",Controller,SAP Sapphire 2026,true
+Daniel,Burton,daniel.burton@bp.com,  BP ,Controller,ProcureCon 2026,true
+Tammy,Ramirez,tammy.ramirez@airbnb.com,Airbnb,CFO,SAP Sapphire 2026,true
+Cheryl,Archer,cheryl.archer@tysonfoods.com,Tyson Foods,Procurement Analyst,SAP Sapphire 2026,true
+Cheryl,Archer,cheryl.archer@tysonfoods.com,TYSON FOODS,Procurement Analyst,SAP Sapphire 2026,true
+Diana,Marshall,diana.marshall@zoom.com,ZOOM,Controller,Gartner CFO Summit 2026,true
+Diana,Marshall,diana.marshall@zoom.com,Zoom,Controller,Gartner CFO Summit 2026,true
+Diana,Marshall,diana.marshall@zoom.com,Zoom Inc.,Controller,Gartner CFO Summit 2026,true
+Jill,Rhodes,jill.rhodes@colgatepalmolive.com,Colgate-Palmolive,CFO,ProcureCon 2026,true
+Alexander,Le,alexander.le@ford.com,Ford Motor Company,IT Director,SAP Sapphire 2026,true
+Alexander,Le,alexander.le@ford.com,FORD MOTOR COMPANY,IT Director,SAP Sapphire 2026,true
+Alexander,Le,alexander.le@ford.com,Ford Motor Company Corporation,IT Director,Gartner CFO Summit 2026,true
+Jason,Hahn,jason.hahn@zoom.com,Zoom Inc.,IT Director,SAP Sapphire 2026,true
+Eric,Phillips,eric.phillips@sweetgreen.com,"Sweetgreen, LLC",Controller,SAP Sapphire 2026,true
+Thomas,Green,thomas.green@bakerhughes.com,  Baker Hughes ,CFO,ProcureCon 2026,true
+Anthony,Gonzalez,anthony.gonzalez@slb.com,SLB,Shared Services Manager,ProcureCon 2026,true
+Anthony,Gonzalez,anthony.gonzalez@slb.com,slb,Shared Services Manager,SAP Sapphire 2026,true
+Anthony,Gonzalez,anthony.gonzalez@slb.com,SLB,Shared Services Manager,ProcureCon 2026,true
+Lisa,Adams,lisa.adams@mondelezinternational.com,Mondelez International,Controller,ProcureCon 2026,true
+Jesse,Benson,jesse.benson@colgatepalmolive.com,"Colgate-Palmolive, LLC",Procurement Analyst,ProcureCon 2026,true
+Brooke,Harvey,BROOKE.HARVEY@PACCAR.COM,  Paccar ,IT Director,Gartner CFO Summit 2026,true
+Angel,Doyle,angel.doyle@sysco.com,Sysco,AP Manager,Gartner CFO Summit 2026,true
+Angel,Doyle,angel.doyle@sysco.com,SYSCO,AP Manager,SAP Sapphire 2026,true
+George,Daniel,george.daniel@kroger.com,kroger,Finance Transformation Lead,SAP Sapphire 2026,true
+George,Daniel,george.daniel@kroger.com,kroger,Finance Transformation Lead,Gartner CFO Summit 2026,true
+Cynthia,Diaz,cynthia.diaz@lyondellbasell.com,LyondellBasell Inc.,AP Manager,ProcureCon 2026,true
+James,West,JAMES.WEST@CARDINALHEALTH.COM,  Cardinal Health ,Software Engineer,Gartner CFO Summit 2026,true
+James,West,james.west@cardinalhealth.com,Cardinal Health,Software Engineer,ProcureCon 2026,true
+James,West,JAMES.WEST@CARDINALHEALTH.COM,Cardinal Health Inc.,Software Engineer,SAP Sapphire 2026,true
+Earl,Anderson,earl.anderson@fedex.com,FedEx Inc.,Controller,ProcureCon 2026,true
+Earl,Anderson,EARL.ANDERSON@FEDEX.COM,FedEx Inc.,Controller,Gartner CFO Summit 2026,true
+Susan,Rogers,susan.rogers@honeywell.com,HONEYWELL,Shared Services Manager,Gartner CFO Summit 2026,true
+Susan,Rogers,SUSAN.ROGERS@HONEYWELL.COM,"Honeywell, LLC",Shared Services Manager,Gartner CFO Summit 2026,true
+Susan,Rogers,susan.rogers@honeywell.com,Honeywell,Shared Services Manager,Gartner CFO Summit 2026,true
+Jeffery,Wagner,jeffery.wagner@shell.com,shell,AP Manager,SAP Sapphire 2026,true
+Jeffery,Wagner,jeffery.wagner@shell.com,"Shell, LLC",AP Manager,SAP Sapphire 2026,true
+Jeffery,Wagner,jeffery.wagner@shell.com,Shell,AP Manager,ProcureCon 2026,true
+Troy,Sanchez,TROY.SANCHEZ@TESLA.COM,"Tesla, LLC",AP Manager,SAP Sapphire 2026,true
+Lisa,Keith,lisa.keith@pfizer.com,Pfizer,Procurement Analyst,SAP Sapphire 2026,true
+Chad,Welch,chad.welch@lowes.com,LOWE'S,IT Director,Gartner CFO Summit 2026,true
+Chad,Welch,chad.welch@lowes.com,Lowe's,IT Director,SAP Sapphire 2026,true
+Chad,Welch,chad.welch@lowes.com,"Lowe's, LLC",IT Director,Gartner CFO Summit 2026,true
+Kimberly,Henson,kimberly.henson@nestle.com,Nestlé,Head of Supply Chain,SAP Sapphire 2026,true
+Ryan,Johnson,RYAN.JOHNSON@PG.COM,Procter & Gamble Corporation,Software Engineer,Gartner CFO Summit 2026,true
+Ryan,Johnson,ryan.johnson@pg.com,Procter&Gamble,Software Engineer,Gartner CFO Summit 2026,true
