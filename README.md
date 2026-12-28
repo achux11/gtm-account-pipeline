@@ -44,7 +44,7 @@ pip install -r requirements.txt
 python -m pytest -q                      # 18 tests, no network needed
 
 read -s ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
-read -s HUBSPOT_TOKEN && export HUBSPOT_TOKEN   # HubSpot private app token (optional)
+read -s HUBSPOT_TOKEN && export HUBSPOT_TOKEN   # HubSpot service key (optional)
 python -m gtm all                        # every stage, then a summary
 python evals/run_eval.py                 # tiers vs hand labels
 ```
