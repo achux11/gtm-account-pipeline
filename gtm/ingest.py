@@ -22,7 +22,9 @@ def _rows(path: Path):
 
 def run(con: sqlite3.Connection, raw_dir: Path | None = None) -> dict:
     raw_dir = Path(raw_dir or config.RAW_DIR)
-    con.execute("DELETE FROM raw_records")
+    # Clear downstream tables first (they reference raw_records); the enrichment cache is kept.
+    for table in ("routing", "scores", "enrichment", "contacts", "account_records", "accounts", "raw_records"):
+        con.execute(f"DELETE FROM {table}")
     counts = {}
     for source, filename in SOURCES.items():
         n = 0

@@ -63,3 +63,13 @@ def test_sample_data_gives_one_account_per_company(con):
     dupes = con.execute("SELECT domain, COUNT(*) FROM accounts WHERE domain IS NOT NULL "
                         "GROUP BY domain HAVING COUNT(*) > 1").fetchall()
     assert dupes == []
+
+
+def test_pipeline_can_rerun_on_existing_database(con):
+    from gtm import route, score
+    for _ in range(2):
+        ingest.run(con)
+        dedupe.run(con)
+        score.run(con, client=None)
+        route.run(con)
+    assert con.execute("SELECT COUNT(*) FROM accounts").fetchone()[0] == 89
