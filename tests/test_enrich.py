@@ -96,3 +96,36 @@ def test_calls_are_spaced_out(con, monkeypatch):
     with respx.mock() as router:
         router.get(config.WIKIDATA_API).mock(return_value=httpx.Response(200, json={"search": []}))
         assert asyncio.run(go()) >= 0.6          # 4 calls, at least 0.2 s apart
+
+
+def test_pick_candidate_prefers_the_richer_item_with_the_same_website():
+    account = {"name": "Netflix", "domain": "netflix.com"}
+    service = entity("Q1", "Netflix", site="netflix.com", industry=None)
+    company = entity("Q2", "Netflix, Inc.", site="https://www.netflix.com", employees=[(13000, "+2023")],
+                     revenue=(33e9, "Q4917"))
+    chosen, method = enrich.pick_candidate(account, [service, company])
+    assert chosen["id"] == "Q2" and method == "domain"
+
+
+def test_fallback_search_finds_company_hidden_behind_surnames(con, monkeypatch):
+    monkeypatch.setattr(config, "ENRICH_MIN_INTERVAL", 0.0)
+    con.execute("INSERT INTO accounts VALUES (1, 'dow.com', 'Dow', 'dow.com', 1, 1)")
+    searches = []
+
+    def handler(request):
+        p = dict(request.url.params)
+        if p["action"] == "wbsearchentities":
+            searches.append(p["search"])
+            return httpx.Response(200, json={"search": [{"id": "Q9" if p["search"] == "Dow Inc" else "Q8"}]})
+        if "claims" in p["props"]:
+            ents = {"Q8": {"id": "Q8", "labels": {"en": {"value": "Dow"}}, "claims": {}},     # a surname
+                    "Q9": entity("Q9", "Dow Inc.", site="dow.com", employees=[(36000, "+2023")])}
+            return httpx.Response(200, json={"entities": {q: ents[q] for q in p["ids"].split("|")}})
+        return httpx.Response(200, json={"entities": {}})
+
+    with respx.mock() as router:
+        router.get(config.WIKIDATA_API).mock(side_effect=handler)
+        enrich.run(con)
+    assert searches == ["Dow", "Dow Inc"]
+    row = con.execute("SELECT wikidata_id, employees FROM enrichment").fetchone()
+    assert tuple(row) == ("Q9", 36000)

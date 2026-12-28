@@ -95,9 +95,9 @@ class WikidataClient:
         self.con.commit()
         return data
 
-    async def search(self, name: str) -> list[str]:
-        data = await self.get(f"search:{name.lower()}", {
-            "action": "wbsearchentities", "search": name, "language": "en", "type": "item", "limit": "5"})
+    async def search(self, name: str, limit: int = 10) -> list[str]:
+        data = await self.get(f"search{limit}:{name.lower()}", {
+            "action": "wbsearchentities", "search": name, "language": "en", "type": "item", "limit": str(limit)})
         return [s["id"] for s in data.get("search", [])]
 
     async def entities(self, ids: list[str], props: str = "claims|labels|descriptions") -> dict:
@@ -155,28 +155,55 @@ def is_company(entity: dict) -> bool:
     return any(entity.get("claims", {}).get(p) for p in COMPANY_PROPS)
 
 
+def richness(entity: dict) -> int:
+    """How much firmographic data an item carries; the real parent company usually has the most."""
+    return sum(bool(entity.get("claims", {}).get(p)) for p in COMPANY_PROPS)
+
+
 def pick_candidate(account: dict, candidates: list[dict]) -> tuple[dict | None, str]:
+    """Prefer items whose website matches the account domain, then an exact name match.
+    Within each group take the richest item (stock listings, divisions and same-name
+    items share a website or name but carry little data), then the best search rank."""
     companies = [e for e in candidates if is_company(e)]
+
+    def best(group):
+        return max(group, key=lambda e: (richness(e), -companies.index(e))) if group else None
+
     if account.get("domain"):
-        for e in companies:
-            site = _website(e)
-            if site and (site == account["domain"] or site.endswith("." + account["domain"])
-                         or account["domain"].endswith("." + site)):
-                return e, "domain"
+        d = account["domain"]
+        by_site = [e for e in companies if (site := _website(e)) and
+                   (site == d or site.endswith("." + d) or d.endswith("." + site))]
+        if by_site:
+            return best(by_site), "domain"
     target = clean_name(account["name"])
-    for e in companies:
-        label = clean_name(e.get("labels", {}).get("en", {}).get("value", ""))
-        if label and (label == target or label.replace(" ", "") == target.replace(" ", "")):
-            return e, "name"
+    by_name = [e for e in companies
+               if (label := clean_name(e.get("labels", {}).get("en", {}).get("value", "")))
+               and label.replace(" ", "") == target.replace(" ", "")]
+    if by_name:
+        return best(by_name), "name"
     return None, "none"
 
 
+def search_queries(account: dict) -> list[str]:
+    """The plain name first; fallbacks only run when it finds no company
+    (a bare 'Dow' or 'Bunge' returns surnames and places)."""
+    name = account["name"].strip()
+    queries = [name, f"{name} Inc", f"{name} company"]
+    if account.get("domain"):
+        queries.append(account["domain"].split(".")[0])
+    return list(dict.fromkeys(queries))
+
+
 async def enrich_account(client: WikidataClient, account: dict) -> dict:
-    ids = await client.search(account["name"])
-    if not ids and account.get("domain"):
-        ids = await client.search(account["domain"].split(".")[0])
-    candidates = list((await client.entities(ids)).values()) if ids else []
-    entity, method = pick_candidate(account, candidates)
+    candidates: dict[str, dict] = {}
+    entity, method = None, "none"
+    for query in search_queries(account):
+        new_ids = [i for i in await client.search(query) if i not in candidates]
+        candidates.update(await client.entities(new_ids))
+        entity, method = pick_candidate(account, list(candidates.values()))
+        # Stop once the match has data beyond a website; otherwise try the next query.
+        if entity and richness(entity) >= 2:
+            break
     result = {"account_id": account["account_id"], "wikidata_id": None, "match_method": method,
               "industry": None, "employees": None, "revenue_usd": None, "country": None,
               "website": None, "description": None}

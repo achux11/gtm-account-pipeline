@@ -69,3 +69,14 @@ def test_account_without_enrichment_goes_to_review(con):
     con.execute("INSERT INTO accounts VALUES (1, 'name:mystery', 'Mystery Co', NULL, 0, 1)")
     score.run(con, client=None)
     assert con.execute("SELECT needs_review FROM scores").fetchone()[0] == 1
+
+
+def test_size_estimated_from_revenue_and_weak_fit_capped():
+    # Revenue known, employees missing: not treated as a small company.
+    assert score.tier_for(score.rules_score({"industry": "petroleum industry", "revenue_usd": 176e9})) == "A"
+    # A huge bank is still capped at Tier B by the ICP.
+    bank = {"industry": "financial services", "employees": 270000, "revenue_usd": 177e9}
+    assert score.tier_for(score.rules_score(bank)) == "B"
+    # 'software industry' must not count as process-heavy just because it says 'industry'.
+    assert score.industry_fit("software industry") == "weak"
+    assert score.industry_fit("pharmaceutical industry; biotechnology") == "process"

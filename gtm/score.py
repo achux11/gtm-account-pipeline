@@ -29,13 +29,14 @@ packaged goods and food, retail, pharmaceuticals, logistics, distribution, metal
 and utilities. Large companies in software, internet, media or financial services are a
 weaker fit (fewer physical supply chains). Small companies are not a fit."""
 
-PROCESS_HEAVY = ("oil", "gas", "petroleum", "petrochemical", "chemical", "manufactur", "industr", "conglomerate",
+PROCESS_HEAVY = ("oil", "gas", "petroleum", "petrochemical", "chemical", "manufactur", "conglomerate",
                  "automotive", "vehicle", "aerospace", "defense", "food", "beverage", "consumer goods", "agri",
                  "retail", "supermarket", "pharmaceutical", "health care", "logistics", "transport", "delivery",
                  "distribution", "wholesale", "mining", "metal", "steel", "aluminium", "aluminum", "utility",
-                 "electric", "energy", "machinery", "apparel", "home appliance", "drink", "brewing")
+                 "electric", "energy", "machinery", "apparel", "clothing", "home appliance", "drink", "brewing",
+                 "engineering", "space", "personal care", "hardware store", "confectionery", "wholesale")
 WEAK_FIT = ("software", "internet", "online", "streaming", "media", "entertainment", "financial", "bank",
-            "payment", "investment", "video game", "social", "film")
+            "payment", "investment", "video game", "social", "film", "tourism", "cloud computing")
 INTENT_WORDS = ("invoice", "close", "purchase order", "procurement", "supply", "vendor", "planning", "match")
 
 USE_CASES = Literal["accounts_payable", "financial_close", "procurement", "supply_chain_planning",
@@ -47,36 +48,51 @@ def tier_for(score: int) -> str:
     return next(t for t, (lo, hi) in TIER_BANDS.items() if lo <= score <= hi)
 
 
-def rules_score(facts: dict) -> int:
-    score = 0
-    emp, rev, ind = facts.get("employees"), facts.get("revenue_usd"), (facts.get("industry") or "").lower()
-    if emp is None:
-        score += 10
-    elif emp >= 50_000:
-        score += 40
-    elif emp >= 10_000:
-        score += 30
-    elif emp >= 1_000:
-        score += 15
-    if rev is None:
-        score += 5
-    elif rev >= 50e9:
-        score += 30
-    elif rev >= 10e9:
-        score += 25
-    elif rev >= 1e9:
-        score += 10
+EMP_POINTS = ((50_000, 40), (10_000, 30), (1_000, 15), (0, 0))
+REV_POINTS = ((50e9, 30), (10e9, 25), (1e9, 10), (0, 0))
+
+
+def _points(value, bands) -> int:
+    return next(pts for floor, pts in bands if value >= floor)
+
+
+def industry_fit(industry: str | None) -> str:
+    """process | weak | other | unknown. A process-heavy word wins over a weak one
+    (e.g. 'pharmaceutical industry; biotechnology' is process-heavy)."""
+    ind = (industry or "").lower()
     if not ind:
-        score += 10
-    elif any(w in ind for w in PROCESS_HEAVY):
-        score += 30
-    elif any(w in ind for w in WEAK_FIT):
-        score += 0
-    else:
-        score += 10
+        return "unknown"
+    if any(w in ind for w in PROCESS_HEAVY):
+        return "process"
+    if any(w in ind for w in WEAK_FIT):
+        return "weak"
+    return "other"
+
+
+def rules_score(facts: dict) -> int:
+    """Size (employees 0-40, revenue 0-30) + industry (0-30) + inbound intent (5).
+
+    Wikidata often has one size figure but not the other, so a missing one is
+    estimated from the one that is known instead of counting as 'small'. With
+    neither, size gets a low default. Weak-fit industries are capped at Tier B,
+    because the ICP says size alone does not make them a fit."""
+    emp, rev = facts.get("employees"), facts.get("revenue_usd")
+    emp_pts = _points(emp, EMP_POINTS) if emp is not None else None
+    rev_pts = _points(rev, REV_POINTS) if rev is not None else None
+    if emp_pts is None and rev_pts is None:
+        emp_pts, rev_pts = 10, 5
+    elif emp_pts is None:
+        emp_pts = round(rev_pts * 40 / 30)
+    elif rev_pts is None:
+        rev_pts = round(emp_pts * 30 / 40)
+    fit = industry_fit(facts.get("industry"))
+    score = emp_pts + rev_pts + {"process": 30, "other": 10, "unknown": 10, "weak": 0}[fit]
     if any(w in (m or "").lower() for m in facts.get("messages", []) for w in INTENT_WORDS):
         score += 5
-    return min(score, 100)
+    score = min(score, 100)
+    if fit == "weak":
+        score = min(score, TIER_BANDS["B"][1])
+    return score
 
 
 class Assessment(BaseModel):

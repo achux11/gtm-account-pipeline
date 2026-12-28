@@ -41,7 +41,7 @@ inbound_forms.csv   ─┘    (SQLite)  accounts  Wikidata  rules +   queue +  H
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python -m pytest -q                      # 20 tests, no network needed
+python -m pytest -q                      # 23 tests, no network needed
 
 read -s ANTHROPIC_API_KEY && export ANTHROPIC_API_KEY
 read -s HUBSPOT_TOKEN && export HUBSPOT_TOKEN   # HubSpot service key (optional)
@@ -59,6 +59,11 @@ the sync is a dry run.
 ICP written in `gtm/score.py`. `evals/run_eval.py` reports accuracy, Tier A
 precision and recall, the confusion matrix and every miss, for rules only and
 for rules plus Claude.
+
+The labels and the scoring rules were both written for this project, and the rules
+were revised once after the first evaluation run (a keyword bug, size estimated from
+whichever of employees or revenue is known, and a Tier B cap for weak-fit industries).
+Treat the numbers as a sanity check on the rules, not a held-out test.
 
 ## Results
 
