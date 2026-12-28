@@ -67,7 +67,19 @@ Treat the numbers as a sanity check on the rules, not a held-out test.
 
 ## Results
 
-Filled in from a real run (`python -m gtm report` and `python evals/run_eval.py`).
+From a full run with no API keys (rules scoring, HubSpot dry run), Dec 28, 2026:
+
+| Stage | Result |
+|---|---|
+| Dedupe | 564 raw rows → **89 accounts** and **222 contacts**; 252 duplicate lead rows merged; 7 new accounts discovered from inbound and events; every contact linked to an account |
+| Enrich | **86 of 89 accounts matched (96.6%)**, 83 by website domain; industry for 80, revenue for 69, employees for 60; 191 API calls, **0 failures**; a rerun reuses the cache |
+| Score vs. hand labels | **84.3%** of all 89 accounts, **90.1%** of the 81 with firmographics; **Tier A precision 100%**, Tier A recall 88.4% |
+| Route | 61 Founders, 13 AE North America, 1 AE International, 6 marketing nurture, **8 to RevOps review** (no data, or nothing to score on) |
+| Sync (dry run) | 89 company and 222 contact upsert payloads written to `output/` |
+
+The first run scored only 52.8%: a keyword that matched the word "industry" in every
+label, stock listings and subsidiaries picked over the parent company, and missing
+employee counts treated as "small". Fixing those raised it to 84.3%.
 
 ## Tests
 
